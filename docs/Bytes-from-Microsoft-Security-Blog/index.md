@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-11-29 | [Defending against ARTEX with Microsoft Perception](2026-11-29-defending-against-artex-with-microsoft-perception.md) | New feature |
 | 2026-11-25 | [What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](2026-11-25-what-defenders-need-to-know-about-artex-the-agentic-ai-framework-threa.md) | Action required |
 | 2026-11-25 | [Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security](2026-11-25-microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email.md) | Other |
 | 2026-11-20 | [Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM](2026-11-20-microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem.md) | Other |

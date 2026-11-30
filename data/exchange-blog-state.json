@@ -731,5 +731,15 @@
     "significant": false,
     "reason": "event announcement (title)",
     "source": "Microsoft 365 Blog"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/": {
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "published": "2026-11-29T18:15:41+00:00",
+    "significant": true,
+    "reason": "Microsoft Perception is reaching general availability for Microsoft Defender customers.",
+    "category": "New feature",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-11-29-defending-against-artex-with-microsoft-perception.md"
   }
 }
