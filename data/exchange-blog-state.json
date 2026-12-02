@@ -741,5 +741,25 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-11-29-defending-against-artex-with-microsoft-perception.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/": {
+    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+    "published": "2026-12-01T17:00:00+00:00",
+    "significant": true,
+    "reason": "This is a promotional blog post celebrating industry analyst recognition rather than a technical release, security update, or actionable change for administrators.",
+    "category": "Other",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-01-microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "published": "2026-12-01T22:34:57+00:00",
+    "significant": true,
+    "reason": "Microsoft details active threat campaigns using AI-assisted offensive tooling and frameworks to target Linux systems rapidly.",
+    "category": "Security update",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-01-threat-actors-use-ai-assisted-framework-to-target-linux-systems.md"
   }
 }

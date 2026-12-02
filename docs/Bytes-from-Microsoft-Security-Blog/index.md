@@ -8,6 +8,8 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-01 | [Threat actors use AI-assisted framework to target Linux systems](2026-12-01-threat-actors-use-ai-assisted-framework-to-target-linux-systems.md) | Security update |
+| 2026-12-01 | [Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](2026-12-01-microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for.md) | Other |
 | 2026-11-29 | [Defending against ARTEX with Microsoft Perception](2026-11-29-defending-against-artex-with-microsoft-perception.md) | New feature |
 | 2026-11-25 | [What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](2026-11-25-what-defenders-need-to-know-about-artex-the-agentic-ai-framework-threa.md) | Action required |
 | 2026-11-25 | [Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security](2026-11-25-microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email.md) | Other |
