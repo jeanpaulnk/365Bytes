@@ -8,6 +8,8 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-03 | [What’s new in Microsoft Security: December 2026](2026-12-03-what-s-new-in-microsoft-security-december-2026.md) | New feature |
+| 2026-12-03 | [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](2026-12-03-unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor.md) | Action required |
 | 2026-12-01 | [Threat actors use AI-assisted framework to target Linux systems](2026-12-01-threat-actors-use-ai-assisted-framework-to-target-linux-systems.md) | Security update |
 | 2026-12-01 | [Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](2026-12-01-microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for.md) | Other |
 | 2026-11-29 | [Defending against ARTEX with Microsoft Perception](2026-11-29-defending-against-artex-with-microsoft-perception.md) | New feature |
