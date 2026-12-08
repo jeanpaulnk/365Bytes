@@ -811,5 +811,35 @@
     "source": "Exchange Team Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-07-addressing-the-exchange-server-december-2026-vulnerability-cve-2026-14.md"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442": {
+    "title": "Released: December 2026 Exchange Server Security Updates",
+    "published": "2026-12-08T20:57:59+00:00",
+    "significant": true,
+    "reason": "Microsoft released critical security updates for Exchange Server, which require immediate administrator action.",
+    "category": "Security update",
+    "source": "Exchange Team Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-08-released-december-2026-exchange-server-security-updates.md"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-purview-blog/managing-classification-exceptions-in-exchange-dlp/ba-p/4571550": {
+    "title": "Managing Classification Exceptions in Exchange DLP",
+    "published": "2026-12-07T23:42:36+00:00",
+    "significant": true,
+    "reason": "This guide details new configuration settings and recommended architectures for handling Exchange Data Loss Prevention (DLP) classification exceptions, such as scan failures and password-protected files.",
+    "category": "Action required",
+    "source": "Microsoft Purview Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-07-managing-classification-exceptions-in-exchange-dlp.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/": {
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "published": "2026-12-08T19:31:32+00:00",
+    "significant": true,
+    "reason": "Microsoft Threat Intelligence detailed an active ClickFix malware campaign utilizing AI coding agents and browser extensions to target crypto users.",
+    "category": "Action required",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-08-clickfix-campaign-targets-crypto-users-with-ai-coding-agent.md"
   }
 }

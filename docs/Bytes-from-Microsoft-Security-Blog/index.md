@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-08 | [ClickFix campaign targets crypto users with AI coding agent](2026-12-08-clickfix-campaign-targets-crypto-users-with-ai-coding-agent.md) | Action required |
 | 2026-12-03 | [What’s new in Microsoft Security: December 2026](2026-12-03-what-s-new-in-microsoft-security-december-2026.md) | New feature |
 | 2026-12-03 | [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](2026-12-03-unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor.md) | Action required |
 | 2026-12-01 | [Threat actors use AI-assisted framework to target Linux systems](2026-12-01-threat-actors-use-ai-assisted-framework-to-target-linux-systems.md) | Security update |

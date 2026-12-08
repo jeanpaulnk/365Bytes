@@ -8,6 +8,7 @@ Short summaries of new articles from the [Exchange Team Blog](https://techcommun
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-08 | [Released: December 2026 Exchange Server Security Updates](2026-12-08-released-december-2026-exchange-server-security-updates.md) | Security update |
 | 2026-12-07 | [Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693](2026-12-07-addressing-the-exchange-server-december-2026-vulnerability-cve-2026-14.md) | Security update |
 | 2026-11-18 | [Sending From Email Aliases – General Availability](2026-11-18-sending-from-email-aliases-general-availability.md) | New feature |
 | 2026-11-17 | [Reject Direct Send now Generally Available in Exchange Online](2026-11-17-reject-direct-send-now-generally-available-in-exchange-online.md) | New feature |
