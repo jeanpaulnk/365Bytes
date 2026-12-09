@@ -841,5 +841,15 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-08-clickfix-campaign-targets-crypto-users-with-ai-coding-agent.md"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/teams-typing-indicator-sequence/ba-p/4580418": {
+    "title": "Teams typing indicator sequence",
+    "published": "2026-12-08T22:52:43+00:00",
+    "significant": true,
+    "reason": "This is a community discussion post about a quirky observation regarding a Teams animation pattern rather than an official Microsoft announcement.",
+    "category": "Other",
+    "source": "Exchange Team Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-08-teams-typing-indicator-sequence.md"
   }
 }
