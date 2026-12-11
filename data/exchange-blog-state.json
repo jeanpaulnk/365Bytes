@@ -849,5 +849,25 @@
     "reason": "off-topic community discussion post, removed manually",
     "category": "Other",
     "source": "Exchange Team Blog"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076": {
+    "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+    "published": "2026-12-10T18:17:33+00:00",
+    "significant": true,
+    "reason": "Exchange Server Subscription Edition Cumulative Update 1 introduces breaking changes regarding product keys and prerequisites, along with new features like TLS 1.3 for SMTP.",
+    "category": "Release",
+    "source": "Exchange Team Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-10-released-exchange-subscription-edition-se-cumulative-update-1.md"
+  },
+  "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424": {
+    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+    "published": "2026-12-10T20:37:18+00:00",
+    "significant": true,
+    "reason": "Microsoft has released a new operations framework and guide for the Microsoft Perception multi-agent security system.",
+    "category": "New feature",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-10-from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-p.md"
   }
 }
