@@ -14,6 +14,12 @@ Hands-on lab notes on Exchange Online, Outlook, Security & Compliance and Cloud 
 | [Get-GroupSendPermissions](Exchange-Online/Get-GroupSendPermissions.md) | List every DL, DDL and Microsoft 365 group on which a user has Send As or Send on Behalf permission. |
 | [Validate your Microsoft 365 cross-tenant access policy](Exchange-Online/Test-XtapM365Config.md) | Read-only script to validate XTAP trust and capabilities for Free/Busy, MailTips and Calendar Sharing while migrating from Organization Relationships and Sharing Policies. |
 
+## Exchange Server
+
+| Article | Description |
+|---|---|
+| [ECP returns HTTP 401 after the Exchange SE CU1 upgrade](Exchange-Server/ECP-401-Unauthorized-After-Exchange-SE-CU1.md) | ECP fails with 401 Unauthorized while OWA works after Exchange SE CU1; toggling OAuth on the OWA and ECP virtual directories restored access. |
+
 ## Outlook
 
 | Article | Description |
