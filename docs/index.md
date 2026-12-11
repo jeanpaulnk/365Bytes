@@ -4,7 +4,7 @@ title: Home
 
 # 365Bytes
 
-Hands-on lab notes on Exchange Online, Outlook, Security & Compliance and Cloud identity.
+Hands-on lab notes on Exchange Online, Exchange Server, Outlook, Security & Compliance and Cloud identity.
 
 ## Exchange Online
 

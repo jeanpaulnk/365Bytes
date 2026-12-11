@@ -1,6 +1,6 @@
 # 365Bytes
 
-Hands-on lab notes on Exchange Online, Outlook, Security & Compliance and Cloud identity, plus short,
+Hands-on lab notes on Exchange Online, Exchange Server, Outlook, Security & Compliance and Cloud identity, plus short,
 automatically updated summaries of Microsoft's product blogs.
 
 **Site:** https://jeanpaulnk.github.io/365Bytes/
@@ -9,7 +9,7 @@ automatically updated summaries of Microsoft's product blogs.
 
 | Section | What it is |
 |---|---|
-| Transport, Exchange Online, Outlook, Identity, Tools | Hand-written lab notes and how-tos. |
+| Transport, Exchange Online, Exchange Server, Outlook, Identity, Tools | Hand-written lab notes and how-tos. |
 | Message Center | Search and read Microsoft 365 Message Center, Microsoft 365 Roadmap and Azure Updates posts, read directly from Microsoft (see [Message Center data](#message-center-data)). The site keeps its own archive of past posts. |
 | Bytes from … | AI summaries of every new article on seven Microsoft blogs, added automatically (see below). |
 
