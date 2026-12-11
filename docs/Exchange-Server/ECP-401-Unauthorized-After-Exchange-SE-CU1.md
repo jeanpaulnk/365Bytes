@@ -59,3 +59,11 @@ The root cause was **not definitively established**. The behavior suggests that 
 - A reported setting is not proof that IIS applied it. After a CU, test ECP as well as OWA.
 - If only ECP fails with 401, compare the OWA and ECP virtual directory authentication settings before looking elsewhere.
 - Re-applying the setting is a low-risk first step. If the problem returns, collect IIS and Exchange logs before and after the toggle to find the cause.
+
+## References
+
+- [Get-OwaVirtualDirectory](https://learn.microsoft.com/powershell/module/exchange/get-owavirtualdirectory) and [Set-OwaVirtualDirectory](https://learn.microsoft.com/powershell/module/exchange/set-owavirtualdirectory)
+- [Get-EcpVirtualDirectory](https://learn.microsoft.com/powershell/module/exchange/get-ecpvirtualdirectory) and [Set-EcpVirtualDirectory](https://learn.microsoft.com/powershell/module/exchange/set-ecpvirtualdirectory)
+- [Restart-WebAppPool (WebAdministration)](https://learn.microsoft.com/powershell/module/webadministration/restart-webapppool)
+- [Exchange Server build numbers and release dates](https://learn.microsoft.com/exchange/new-features/build-numbers-and-release-dates)
+- [Install Exchange Server cumulative updates](https://learn.microsoft.com/exchange/plan-and-deploy/install-cumulative-updates)
