@@ -17,13 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false   # the token is added only in the commit step
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.x'
       - name: Install GitHub Copilot CLI (pinned; no secrets in this step)
         # Pinned so a new upstream release can't change what runs next to the token. Dependabot
         # can't bump this: update the version by hand when you want a newer CLI.
-        run: npm install -g @github/copilot@1.0.114 || echo "::warning::Copilot CLI install failed; summaries fall back to Gemini"
+        run: npm install -g --ignore-scripts @github/copilot@1.0.114 || echo "::warning::Copilot CLI install failed; summaries fall back to Gemini"
       - id: run
         run: python scripts/exchange_blog.py
         env:
@@ -50,6 +52,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Bytes from Microsoft blogs: ${{ steps.run.outputs.posted || 0 }} new post(s)"
-          git push
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$AUTH"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" push origin HEAD:"$GITHUB_REF_NAME"
           # Pushes made with GITHUB_TOKEN do not start other workflows, so start the deploy explicitly.
           if [ "${{ steps.run.outputs.posted || 0 }}" != "0" ]; then gh workflow run docs.yml --ref main; fi
