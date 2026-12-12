@@ -8,6 +8,9 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-12 | [Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](2026-12-12-beyond-patching-protecting-your-business-against-ai-enabled-attacks-li.md) | Action required |
+| 2026-12-11 | [Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](2026-12-11-critical-asp-net-and-iis-vulnerabilities-exploitation-mitigation-and-m.md) | Action required |
+| 2026-12-11 | [ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal](2026-12-11-shadowwraith-frostymorph-reverse-engineering-secret-blizzard-s-net-ars.md) | Security update |
 | 2026-12-10 | [From first alert to verified outcome: How to operationalize Microsoft Perception](2026-12-10-from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-p.md) | New feature |
 | 2026-12-08 | [ClickFix campaign targets crypto users with AI coding agent](2026-12-08-clickfix-campaign-targets-crypto-users-with-ai-coding-agent.md) | Action required |
 | 2026-12-03 | [What’s new in Microsoft Security: December 2026](2026-12-03-what-s-new-in-microsoft-security-december-2026.md) | New feature |
