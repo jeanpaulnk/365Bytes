@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-15 | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](2026-12-15-microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leader.md) | Other |
 | 2026-12-14 | [Agentic offensive framework used in software supply chain attack affecting hundreds](2026-12-14-agentic-offensive-framework-used-in-software-supply-chain-attack-affec.md) | Action required |
 | 2026-12-12 | [Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](2026-12-12-beyond-patching-protecting-your-business-against-ai-enabled-attacks-li.md) | Action required |
 | 2026-12-11 | [Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](2026-12-11-critical-asp-net-and-iis-vulnerabilities-exploitation-mitigation-and-m.md) | Action required |
