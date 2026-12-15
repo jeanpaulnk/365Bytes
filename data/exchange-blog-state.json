@@ -919,5 +919,25 @@
     "source": "Microsoft Copilot Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-11-every-business-needs-ai-finops-here-s-what-to-look-for.md"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133": {
+    "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
+    "published": "2026-12-14T17:00:00+00:00",
+    "significant": true,
+    "reason": "This post announces the general availability of a new configuration setting for Exchange Online message trace retention.",
+    "category": "New feature",
+    "source": "Exchange Team Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-14-announcing-general-availability-of-customized-message-trace-retention.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/": {
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "published": "2026-12-14T18:45:07+00:00",
+    "significant": true,
+    "reason": "A sophisticated software supply chain attack using an agentic offensive framework affected hundreds of organizations via compromised official update channels.",
+    "category": "Action required",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-14-agentic-offensive-framework-used-in-software-supply-chain-attack-affec.md"
   }
 }
