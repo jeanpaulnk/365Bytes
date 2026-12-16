@@ -969,5 +969,25 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-15-microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leader.md"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608": {
+    "title": "Resetting ASP.NET keys on Exchange servers",
+    "published": "2026-12-15T22:16:30+00:00",
+    "significant": true,
+    "reason": "Microsoft released a new official script to automate the rotation of ASP.NET keys on Exchange Server.",
+    "category": "Action required",
+    "source": "Exchange Team Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-15-resetting-asp-net-keys-on-exchange-servers.md"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078": {
+    "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon",
+    "published": "2026-12-16T20:56:26+00:00",
+    "significant": true,
+    "reason": "Basic authentication for SMTP AUTH in Exchange Online is being disabled by default starting January 2027.",
+    "category": "Retirement",
+    "source": "Exchange Team Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-16-reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-so.md"
   }
 }

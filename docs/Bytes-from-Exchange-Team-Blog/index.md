@@ -8,6 +8,8 @@ Short summaries of new articles from the [Exchange Team Blog](https://techcommun
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-16 | [Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon](2026-12-16-reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-so.md) | Retirement |
+| 2026-12-15 | [Resetting ASP.NET keys on Exchange servers](2026-12-15-resetting-asp-net-keys-on-exchange-servers.md) | Action required |
 | 2026-12-14 | [Announcing general availability of customized Message Trace retention in Exchange Online](2026-12-14-announcing-general-availability-of-customized-message-trace-retention.md) | New feature |
 | 2026-12-10 | [Released: Exchange Subscription Edition \(SE\) Cumulative Update 1](2026-12-10-released-exchange-subscription-edition-se-cumulative-update-1.md) | Release |
 | 2026-12-08 | [Released: December 2026 Exchange Server Security Updates](2026-12-08-released-december-2026-exchange-server-security-updates.md) | Security update |
