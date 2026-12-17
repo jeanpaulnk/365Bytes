@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft 365 Blog](https://techcommun
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-16 | [How to Build the Enterprise Learning Loop](2026-12-16-how-to-build-the-enterprise-learning-loop.md) | Other |
 | 2026-12-14 | [Defined Terms in Microsoft Word](2026-12-14-defined-terms-in-microsoft-word.md) | New feature |
 | 2026-12-02 | [Create and edit diagrams with Microsoft Visio Desktop MCP \(Preview\)](2026-12-02-create-and-edit-diagrams-with-microsoft-visio-desktop-mcp-preview.md) | New feature |
 | 2026-11-17 | [Multi-tenant management: Tenants, agents, and AI spend in one place](2026-11-17-multi-tenant-management-tenants-agents-and-ai-spend-in-one-place.md) | New feature |
