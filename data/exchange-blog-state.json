@@ -999,5 +999,15 @@
     "source": "Microsoft 365 Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-16-how-to-build-the-enterprise-learning-loop.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/": {
+    "title": "How Project Hyenas found a missing reference in ksmbd",
+    "published": "2026-12-17T21:07:16+00:00",
+    "significant": true,
+    "reason": "The article discusses a Linux kernel SMB server (ksmbd) vulnerability (CVE-2026-89788) involving use-after-free, prompting security patches and stable backports.",
+    "category": "Security update",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-17-how-project-hyenas-found-a-missing-reference-in-ksmbd.md"
   }
 }
