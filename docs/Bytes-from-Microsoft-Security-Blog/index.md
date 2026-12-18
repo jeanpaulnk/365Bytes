@@ -8,6 +8,8 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-18 | [Accelerating the transition to stronger cryptography](2026-12-18-accelerating-the-transition-to-stronger-cryptography.md) | Action required |
+| 2026-12-18 | [MDASH helps teams strengthen cryptography in source code](2026-12-18-mdash-helps-teams-strengthen-cryptography-in-source-code.md) | New feature |
 | 2026-12-17 | [How Project Hyenas found a missing reference in ksmbd](2026-12-17-how-project-hyenas-found-a-missing-reference-in-ksmbd.md) | Security update |
 | 2026-12-15 | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](2026-12-15-microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leader.md) | Other |
 | 2026-12-14 | [Agentic offensive framework used in software supply chain attack affecting hundreds](2026-12-14-agentic-offensive-framework-used-in-software-supply-chain-attack-affec.md) | Action required |

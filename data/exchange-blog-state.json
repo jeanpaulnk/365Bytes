@@ -1019,5 +1019,25 @@
     "source": "Microsoft Defender Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-17-protect-against-agentic-offensive-frameworks-with-microsoft-defender-a.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/": {
+    "title": "Accelerating the transition to stronger cryptography",
+    "published": "2026-12-18T17:00:00+00:00",
+    "significant": true,
+    "reason": "Microsoft has accelerated its target timeline for transitioning critical products and services to post-quantum and hybrid cryptography to the end of 2027.",
+    "category": "Action required",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-18-accelerating-the-transition-to-stronger-cryptography.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/": {
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "published": "2026-12-18T17:00:00+00:00",
+    "significant": true,
+    "reason": "Microsoft has updated its MDASH code scanner with new detection capabilities for post-quantum cryptography readiness.",
+    "category": "New feature",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-18-mdash-helps-teams-strengthen-cryptography-in-source-code.md"
   }
 }
