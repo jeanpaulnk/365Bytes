@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Defender Blog](https://techc
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-17 | [Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception](2026-12-17-protect-against-agentic-offensive-frameworks-with-microsoft-defender-a.md) | New feature |
 | 2026-11-17 | [Vulnerability shielding: Protect the time before the patch](2026-11-17-vulnerability-shielding-protect-the-time-before-the-patch.md) | New feature |
 | 2026-11-06 | [Enhancements to the Protection and Posture Insights report](2026-11-06-enhancements-to-the-protection-and-posture-insights-report.md) | New feature |
 | 2026-10-27 | [Part 4: See, investigate, and measure email and collaboration attacks with Defender reporting](2026-10-27-part-4-see-investigate-and-measure-email-and-collaboration-attacks-wit.md) | New feature |

@@ -1009,5 +1009,15 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-17-how-project-hyenas-found-a-missing-reference-in-ksmbd.md"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399": {
+    "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
+    "published": "2026-12-17T19:02:01+00:00",
+    "significant": true,
+    "reason": "Announces new capabilities in Microsoft Defender and Microsoft Perception to automatically defend against agentic offensive frameworks at machine speed.",
+    "category": "New feature",
+    "source": "Microsoft Defender Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-17-protect-against-agentic-offensive-frameworks-with-microsoft-defender-a.md"
   }
 }
