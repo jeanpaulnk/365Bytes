@@ -1039,5 +1039,15 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-18-mdash-helps-teams-strengthen-cryptography-in-source-code.md"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492": {
+    "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
+    "published": "2026-12-17T21:21:02+00:00",
+    "significant": true,
+    "reason": "Microsoft Entra External ID has introduced new advanced branding, visual customizations, and custom HTML/JS for hosted authentication flows in public preview.",
+    "category": "New feature",
+    "source": "Microsoft Entra Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-17-external-id-unveils-new-advanced-branding-and-visual-customizations-fo.md"
   }
 }

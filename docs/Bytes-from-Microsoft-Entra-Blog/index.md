@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Entra Blog](https://techcomm
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-17 | [External ID unveils new, advanced branding and visual customizations for hosted authentication flows](2026-12-17-external-id-unveils-new-advanced-branding-and-visual-customizations-fo.md) | New feature |
 | 2026-12-15 | [What's new in Microsoft Entra PIM: just-in-time access for the teams around you](2026-12-15-what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the-teams-ar.md) | New feature |
 | 2026-12-09 | [Help prevent risky changes before they happen with Microsoft Entra resource policy](2026-12-09-help-prevent-risky-changes-before-they-happen-with-microsoft-entra-res.md) | New feature |
 | 2026-12-03 | [What's new in Microsoft Entra: December 2026](2026-12-03-what-s-new-in-microsoft-entra-december-2026.md) | New feature |
