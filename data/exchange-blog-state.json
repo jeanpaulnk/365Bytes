@@ -1049,5 +1049,15 @@
     "source": "Microsoft Entra Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-17-external-id-unveils-new-advanced-branding-and-visual-customizations-fo.md"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978": {
+    "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
+    "published": "2026-12-18T16:00:00+00:00",
+    "significant": true,
+    "reason": "The post highlights new generally available and preview features for Microsoft Entra Suite related to automated least privilege and lifecycle workflows.",
+    "category": "New feature",
+    "source": "Microsoft Entra Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-18-holiday-how-to-part-1-cut-access-sprawl-by-automating-least-privilege.md"
   }
 }
