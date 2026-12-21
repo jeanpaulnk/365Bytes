@@ -1059,5 +1059,15 @@
     "source": "Microsoft Entra Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-18-holiday-how-to-part-1-cut-access-sprawl-by-automating-least-privilege.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/": {
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "published": "2026-12-21T16:48:41+00:00",
+    "significant": true,
+    "reason": "The article analyzes agentic offensive frameworks like CyberStrikeAI used by threat actors and details defensive priorities and mitigations.",
+    "category": "Security update",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-21-beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offens.md"
   }
 }
