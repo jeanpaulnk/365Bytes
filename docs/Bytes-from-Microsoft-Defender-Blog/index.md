@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Defender Blog](https://techc
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-21 | [Best practices: Hunt for data loss prevention behaviors in Microsoft Defender](2026-12-21-best-practices-hunt-for-data-loss-prevention-behaviors-in-microsoft-de.md) | Action required |
 | 2026-12-17 | [Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception](2026-12-17-protect-against-agentic-offensive-frameworks-with-microsoft-defender-a.md) | New feature |
 | 2026-11-17 | [Vulnerability shielding: Protect the time before the patch](2026-11-17-vulnerability-shielding-protect-the-time-before-the-patch.md) | New feature |
 | 2026-11-06 | [Enhancements to the Protection and Posture Insights report](2026-11-06-enhancements-to-the-protection-and-posture-insights-report.md) | New feature |
