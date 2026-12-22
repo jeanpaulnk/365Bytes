@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-22 | [Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX](2026-12-22-meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-ar.md) | New feature |
 | 2026-12-21 | [Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks](2026-12-21-beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offens.md) | Security update |
 | 2026-12-18 | [Accelerating the transition to stronger cryptography](2026-12-18-accelerating-the-transition-to-stronger-cryptography.md) | Action required |
 | 2026-12-18 | [MDASH helps teams strengthen cryptography in source code](2026-12-18-mdash-helps-teams-strengthen-cryptography-in-source-code.md) | New feature |
