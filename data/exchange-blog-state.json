@@ -1099,5 +1099,25 @@
     "source": "Microsoft Entra Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-21-holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with-microso.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/": {
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "published": "2026-12-23T02:43:08+00:00",
+    "significant": true,
+    "reason": "A critical security vulnerability in Node.js (CVE-2026-143945) allows for denial of service and potential remote code execution, requiring immediate patching.",
+    "category": "Security update",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-23-defending-against-a-critical-json-parse-vulnerability-in-node-js.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/": {
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "published": "2026-12-23T03:35:12+00:00",
+    "significant": true,
+    "reason": "A threat actor (Storm-3429) is actively exploiting compromised Ivanti ITSM integration credentials to access Microsoft Graph, read mailboxes, and establish persistence in Entra ID tenants.",
+    "category": "Action required",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-23-storm-3429-uses-aofs-and-targets-ivanti-integration-credentials-for-mi.md"
   }
 }

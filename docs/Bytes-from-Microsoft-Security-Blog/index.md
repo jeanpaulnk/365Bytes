@@ -8,6 +8,8 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-23 | [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](2026-12-23-storm-3429-uses-aofs-and-targets-ivanti-integration-credentials-for-mi.md) | Action required |
+| 2026-12-23 | [Defending against a critical JSON.parse vulnerability in Node.js](2026-12-23-defending-against-a-critical-json-parse-vulnerability-in-node-js.md) | Security update |
 | 2026-12-22 | [Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX](2026-12-22-meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-ar.md) | New feature |
 | 2026-12-21 | [Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks](2026-12-21-beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offens.md) | Security update |
 | 2026-12-18 | [Accelerating the transition to stronger cryptography](2026-12-18-accelerating-the-transition-to-stronger-cryptography.md) | Action required |
