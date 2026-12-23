@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Entra Blog](https://techcomm
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-21 | [Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite](2026-12-21-holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with-microso.md) | New feature |
 | 2026-12-18 | [Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite](2026-12-18-holiday-how-to-part-1-cut-access-sprawl-by-automating-least-privilege.md) | New feature |
 | 2026-12-17 | [External ID unveils new, advanced branding and visual customizations for hosted authentication flows](2026-12-17-external-id-unveils-new-advanced-branding-and-visual-customizations-fo.md) | New feature |
 | 2026-12-15 | [What's new in Microsoft Entra PIM: just-in-time access for the teams around you](2026-12-15-what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the-teams-ar.md) | New feature |

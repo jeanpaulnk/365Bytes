@@ -1089,5 +1089,15 @@
     "source": "Microsoft Defender Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-21-best-practices-hunt-for-data-loss-prevention-behaviors-in-microsoft-de.md"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091": {
+    "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite",
+    "published": "2026-12-21T23:13:23+00:00",
+    "significant": true,
+    "reason": "Introduces new features, capabilities, and guidance for Microsoft Entra Private Access and Zero Trust deployment.",
+    "category": "New feature",
+    "source": "Microsoft Entra Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-21-holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with-microso.md"
   }
 }
