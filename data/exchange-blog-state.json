@@ -1119,5 +1119,15 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-23-storm-3429-uses-aofs-and-targets-ivanti-integration-credentials-for-mi.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/": {
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "published": "2026-12-23T22:22:29+00:00",
+    "significant": true,
+    "reason": "The article provides threat intelligence research and insights into how attackers use AI agents, without announcing product updates, security patches, or required administrative actions.",
+    "category": "Other",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-23-behind-the-prompts-what-agentic-attackers-own-conversations-reveal.md"
   }
 }
