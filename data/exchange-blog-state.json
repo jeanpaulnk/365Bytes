@@ -1129,5 +1129,15 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-23-behind-the-prompts-what-agentic-attackers-own-conversations-reveal.md"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090": {
+    "title": "Holiday how-to, Part 3: Secure access to AI apps and agents in 2027 with Microsoft Entra Suite",
+    "published": "2026-12-28T16:00:00+00:00",
+    "significant": true,
+    "reason": "Introduces new features and previews for securing AI apps and agents within the Microsoft Entra Suite and Global Secure Access.",
+    "category": "New feature",
+    "source": "Microsoft Entra Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-28-holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in-2027-with.md"
   }
 }
