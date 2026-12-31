@@ -1139,5 +1139,15 @@
     "source": "Microsoft Entra Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-28-holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in-2027-with.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/": {
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "published": "2026-12-30T21:00:00+00:00",
+    "significant": true,
+    "reason": "Details active threat campaigns involving Storm-3429 targeting IT service integrations and provides guidance on critical Node.js vulnerabilities and Microsoft Perception defenses.",
+    "category": "Action required",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-30-turning-threat-intelligence-into-action-strengthening-defenses-against.md"
   }
 }
