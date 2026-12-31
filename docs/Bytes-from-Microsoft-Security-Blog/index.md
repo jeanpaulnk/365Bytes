@@ -8,6 +8,7 @@ Short summaries of new articles from the [Microsoft Security Blog](https://www.m
 
 | Date | Article | Type |
 |---|---|---|
+| 2026-12-31 | [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](2026-12-31-changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash.md) | New feature |
 | 2026-12-30 | [Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks](2026-12-30-turning-threat-intelligence-into-action-strengthening-defenses-against.md) | Action required |
 | 2026-12-23 | [Behind the prompts: What agentic attackers’ own conversations reveal](2026-12-23-behind-the-prompts-what-agentic-attackers-own-conversations-reveal.md) | Other |
 | 2026-12-23 | [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](2026-12-23-storm-3429-uses-aofs-and-targets-ivanti-integration-credentials-for-mi.md) | Action required |

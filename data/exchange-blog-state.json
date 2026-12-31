@@ -1149,5 +1149,15 @@
     "source": "Microsoft Security Blog",
     "summarised_by": "Google Gemini, gemini-flash-lite-latest",
     "file": "2026-12-30-turning-threat-intelligence-into-action-strengthening-defenses-against.md"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/": {
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "published": "2026-12-31T20:00:00+00:00",
+    "significant": true,
+    "reason": "Announces general availability and preview updates for a new cybersecurity AI model (MAI Cyber 2 Flash) in Microsoft security tools.",
+    "category": "New feature",
+    "source": "Microsoft Security Blog",
+    "summarised_by": "Google Gemini, gemini-flash-lite-latest",
+    "file": "2026-12-31-changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash.md"
   }
 }
